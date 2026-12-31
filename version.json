@@ -1,6 +1,6 @@
 {
-  "version": "1.2.0",
-  "buildNumber": 3,
-  "apkUrl": "https://github.com/truong787833/banso-esp32-ota/releases/download/v1.2.0/banso_esp32_v1.2.0.apk",
-  "notes": "Nâng cấp v1.2.0: Tích hợp sẵn bộ 10 bia quân sự siêu nét Real-ESRGAN (Bia số 4A, 6, 7, 7B, 7C, 8, 8C, 8E, 10) và mục Bài bắn (tạo/sửa/xóa bài bắn, chọn loại bia áp dụng và số viên đạn riêng cho từng bài)."
+  "version": "1.2.1",
+  "buildNumber": 4,
+  "apkUrl": "https://github.com/truong787833/banso-esp32-ota/releases/download/v1.2.1/banso_esp32_v1.2.1.apk",
+  "notes": "Cập nhật v1.2.1: Tự động ẩn hoàn toàn nút Bắn thử khi đã kết nối Bluetooth ESP32 để tránh chạm nhầm làm mất đạn của người bắn thật."
 }
