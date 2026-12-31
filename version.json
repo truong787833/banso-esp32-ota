@@ -1,6 +1,6 @@
 {
-  "version": "1.2.2",
-  "buildNumber": 5,
-  "apkUrl": "https://github.com/truong787833/banso-esp32-ota/releases/download/v1.2.2/banso_esp32_v1.2.2.apk",
-  "notes": "Cập nhật v1.2.2: Sửa triệt để lỗi thanh 3 nút điều hướng Android che nút/chữ ở đáy màn hình (SafeArea toàn app) và nâng cấp giao diện khí tài (huy hiệu chiến sĩ, thanh đạn trực quan, thẻ điểm màu nhấn)."
+  "version": "1.2.3",
+  "buildNumber": 6,
+  "apkUrl": "https://github.com/truong787833/banso-esp32-ota/releases/download/v1.2.3/banso_esp32_v1.2.3.apk",
+  "notes": "Cập nhật v1.2.3: Hiển thị trực quan tấm bia cùng toàn bộ các lỗ đạn đánh số ngay trong màn hình Lịch sử của từng người bắn (tự tái dựng lại cả các lượt đã lưu từ trước)."
 }
